@@ -1,0 +1,28 @@
+
+:root{--bg:#05060a;--ink:#eaeefc;--muted:#9aa3c7;--line:#ffffff22;}
+*{box-sizing:border-box}html,body{height:100%}body{margin:0;font-family:Inter,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);overflow-x:hidden}
+.stars,.stars:after{position:fixed;inset:0;z-index:0;background:
+radial-gradient(#ffffff55 1px,transparent 1.6px) 10px 10px/120px 120px,
+radial-gradient(#ffffff33 1px,transparent 1.6px) 70px 60px/140px 140px,
+radial-gradient(#ffffff22 .8px,transparent 1.2px) 50px 90px/160px 160px;opacity:.55;pointer-events:none}
+.stars:after{content:"";transform:scale(1.4);filter:blur(1px);opacity:.35}
+.arc{position:fixed;inset:0;z-index:1;pointer-events:none}
+.arc:before{content:"";position:absolute;left:50%;top:38%;transform:translate(-50%,-50%);width:min(1400px,95vw);height:min(600px,48vw);background:
+radial-gradient(120% 100% at 50% 0%,transparent 56%,
+rgba(255,0,0,.06) 56.5%,rgba(255,154,0,.07) 58%,
+rgba(255,255,0,.07) 59.5%,rgba(0,255,0,.07) 61%,
+rgba(0,200,255,.07) 62.5%,rgba(0,0,255,.07) 64%,
+rgba(150,0,255,.07) 65.5%,transparent 68%);
+filter:blur(1px);opacity:.8}
+.hex{position:fixed;inset:0;z-index:2;display:flex;align-items:center;justify-content:center;pointer-events:none}
+.hex svg{width:min(70vw,980px);height:auto;opacity:.9}
+.hex line{stroke:var(--line);stroke-width:2}
+.viewport{min-height:100vh;display:grid;grid-template-rows:auto 1fr}
+.hero{position:relative;z-index:4;display:flex;justify-content:center;align-items:flex-start;padding:6vh 16px 2vh;text-align:center}
+.hero h1{margin:0 0 8px;font-weight:900;font-size:clamp(2.2rem,6vw,5rem);line-height:1.05;background:linear-gradient(90deg,#ff2a2a 0%,#ffa52a 16%,#f9ff2a 32%,#2aff61 48%,#2ab3ff 64%,#2a32ff 80%,#7a2aff 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;text-shadow:0 2px 12px rgba(0,0,0,.65)}
+.hero .credit{font-size:.9rem;letter-spacing:.02em;color:#e0e7ffcc}
+.main{position:relative;z-index:6;max-width:1000px;margin:0 auto;padding:8px 14px;width:100%;color:#d9e2ff}
+.info{height:100%;display:grid;align-content:center;justify-content:center;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media (max-width:800px){.info{grid-template-columns:1fr}}
+.card{background:#0a0f1f;border:1px solid #ffffff17;border-radius:12px;padding:12px}
+h2{margin:.05em 0 .25em;font-size:1.18rem;color:#79f2ff}p{margin:.35em 0}ul{padding-left:1.05rem;margin:.2rem 0}li{margin:.18rem 0}
